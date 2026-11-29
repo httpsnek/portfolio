@@ -300,25 +300,46 @@ nav {
   margin-bottom: 2.5rem;
 }
 
+.tech-group {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 0.5rem 1.5rem;
+  align-items: baseline;
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.tech-group:last-child {
+  border-bottom: 1px solid var(--border);
+}
+
+.tech-group-title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+}
+
 .tech-stack {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
+  gap: 0.4rem;
 }
 
 .tech-tag {
-  padding: 0.6rem 1.1rem;
+  padding: 0.25rem 0.65rem;
   background: var(--bg-secondary);
   border: 1px solid var(--border);
-  border-radius: 8px;
-  font-weight: 600;
-  font-size: 0.85rem;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.8rem;
+  line-height: 1.5;
   color: var(--text-primary);
   transition: var(--transition-ui);
 }
 
 .tech-tag:hover {
-  background: var(--accent-light);
   border-color: var(--accent);
   color: var(--accent);
 }
@@ -332,15 +353,17 @@ nav {
 }
 
 .skills-list {
-  border-top: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0 2rem;
 }
 
 .skills-row {
-  display: grid;
-  grid-template-columns: minmax(180px, 240px) 1fr;
-  gap: 0.5rem 2rem;
-  padding: 1.15rem 0;
-  border-bottom: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem 0 1.1rem;
+  border-top: 1px solid var(--border);
 }
 
 .skills-row dt {
@@ -352,21 +375,32 @@ nav {
 .skills-row dd {
   display: flex;
   flex-direction: column;
-  gap: 0.25rem;
+  gap: 0.35rem;
 }
 
 .skills-stack {
-  font-size: 0.95rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
   color: var(--text-primary);
 }
 
 .skills-proof {
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   color: var(--text-secondary);
 }
 
+@media (max-width: 900px) {
+  .skills-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 @media (max-width: 600px) {
-  .skills-row {
+  .skills-list {
+    grid-template-columns: 1fr;
+  }
+
+  .tech-group {
     grid-template-columns: 1fr;
   }
 }
@@ -1006,15 +1040,6 @@ nav {
     margin-bottom: 2rem;
   }
 
-  .tech-stack {
-    gap: 0.5rem;
-  }
-
-  .tech-tag {
-    padding: 0.5rem 0.875rem;
-    font-size: 0.8rem;
-  }
-
   /* Counters */
   .counters {
     grid-template-columns: repeat(3, 1fr);
@@ -1142,19 +1167,6 @@ nav {
   flex-shrink: 0;
   margin-top: 0.15rem;
   color: var(--accent);
-}
-
-.tech-group + .tech-group {
-  margin-top: 1.5rem;
-}
-
-.tech-group-title {
-  margin-bottom: 0.75rem;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--text-tertiary);
 }
 
 .about-text p,
