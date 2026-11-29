@@ -43,12 +43,6 @@
   inset: 0;
   background: radial-gradient(ellipse at 30% 50%, rgba(124, 58, 237, 0.08) 0%, transparent 50%),
               radial-gradient(ellipse at 70% 50%, rgba(37, 99, 235, 0.08) 0%, transparent 50%);
-  animation: welcome-bg-shift 8s ease-in-out infinite alternate;
-}
-
-@keyframes welcome-bg-shift {
-  0% { opacity: 0.5; }
-  100% { opacity: 1; }
 }
 
 /* Welcome text */
@@ -67,7 +61,7 @@
   text-transform: uppercase;
   margin-bottom: 0.75rem;
   opacity: 0;
-  animation: welcome-fade-in 600ms ease forwards 200ms;
+  animation: welcome-fade-in 300ms var(--ease-out) forwards 0ms;
 }
 
 .welcome-name {
@@ -78,7 +72,7 @@
   line-height: 1.1;
   margin-bottom: 0.5rem;
   opacity: 0;
-  animation: welcome-slide-up 700ms ease forwards 400ms;
+  animation: welcome-slide-up 350ms var(--ease-out) forwards 60ms;
 }
 
 .welcome-title {
@@ -86,7 +80,7 @@
   font-weight: 300;
   color: #71717a;
   opacity: 0;
-  animation: welcome-fade-in 600ms ease forwards 600ms;
+  animation: welcome-fade-in 300ms var(--ease-out) forwards 120ms;
 }
 
 /* Carousel section */
@@ -98,7 +92,7 @@
   gap: 2rem;
   margin-bottom: 2rem;
   opacity: 0;
-  animation: welcome-fade-in 600ms ease forwards 800ms;
+  animation: welcome-fade-in 300ms var(--ease-out) forwards 180ms;
 }
 
 /* Arrow buttons */
@@ -113,8 +107,7 @@
   border-radius: 50%;
   color: #a1a1aa;
   font-size: 1.5rem;
-  transition: all 300ms ease;
-  cursor: none;
+  transition: var(--transition-ui);
   user-select: none;
   flex-shrink: 0;
 }
@@ -123,7 +116,6 @@
   background: rgba(255, 255, 255, 0.1);
   border-color: rgba(255, 255, 255, 0.2);
   color: #f4f4f5;
-  transform: scale(1.1);
 }
 
 .carousel-arrow:active {
@@ -154,8 +146,7 @@
   height: 320px;
   border-radius: 16px;
   overflow: hidden;
-  transition: all 600ms cubic-bezier(0.4, 0, 0.2, 1);
-  cursor: none;
+  transition: var(--transition-ui);
   backface-visibility: hidden;
   top: 50%;
   left: 50%;
@@ -283,12 +274,6 @@
   width: 200%;
   height: 200%;
   background: radial-gradient(circle at 30% 40%, rgba(124, 58, 237, 0.1) 0%, transparent 50%);
-  animation: dark-card-glow 4s ease-in-out infinite alternate;
-}
-
-@keyframes dark-card-glow {
-  0% { transform: translate(0, 0); }
-  100% { transform: translate(10%, 10%); }
 }
 
 .card-dark .card-glass-block {
@@ -528,7 +513,7 @@
   color: #52525b;
   margin-bottom: 2rem;
   opacity: 0;
-  animation: welcome-fade-in 600ms ease forwards 1000ms;
+  animation: welcome-fade-in 300ms var(--ease-out) forwards 240ms;
 }
 
 .welcome-hint span {
@@ -548,21 +533,19 @@
   font-size: 1rem;
   font-weight: 500;
   letter-spacing: 0.05em;
-  cursor: none;
-  transition: all 400ms ease;
+  transition: var(--transition-ui);
   opacity: 0;
-  animation: welcome-fade-in 600ms ease forwards 1200ms;
+  animation: welcome-fade-in 300ms var(--ease-out) forwards 300ms;
 }
 
 .welcome-enter:hover {
   background: rgba(255, 255, 255, 0.05);
   border-color: rgba(255, 255, 255, 0.3);
-  transform: translateY(-2px);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
 }
 
 .welcome-enter:active {
-  transform: translateY(0);
+  transform: scale(0.97);
 }
 
 /* ============================================
@@ -668,7 +651,7 @@
   z-index: 2;
   margin-bottom: 1.5rem;
   opacity: 0;
-  animation: welcome-fade-in 600ms ease forwards 900ms;
+  animation: welcome-fade-in 300ms var(--ease-out) forwards 200ms;
 }
 
 .carousel-dot {
@@ -676,8 +659,7 @@
   height: 8px;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.15);
-  transition: all 300ms ease;
-  cursor: none;
+  transition: var(--transition-ui);
 }
 
 .carousel-dot.active {

@@ -6,26 +6,17 @@
   <title>Portfolio - Web Developer & Automation Engineer</title>
   <meta name="description" content="Web developer and automation engineer based in Prague. Building secure web experiences and intelligent automation systems.">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&family=Press+Start+2P&display=swap">
+
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/cursor.css">
   <link rel="stylesheet" href="css/welcome.css">
   <link rel="stylesheet" href="css/sections.css">
 </head>
 <body>
-  <!-- ============================================
-       CURSOR ELEMENTS
-       ============================================ -->
-  <div class="cursor-dot"></div>
-  <div class="cursor-ring"></div>
-  <div class="cursor-trail"></div>
-  <div class="cursor-trail"></div>
-  <div class="cursor-trail"></div>
-  <div class="cursor-trail"></div>
-  <div class="cursor-trail"></div>
-  <div class="cursor-trail"></div>
-
   <!-- ============================================
        WELCOME SCREEN
        ============================================ -->
@@ -191,7 +182,7 @@
       <div class="hero-greeting">Hello, I'm</div>
       <h1 class="hero-name">Hosalo Mykyta</h1>
       <p class="hero-subtitle">
-        I build <span class="typewriter-text" id="typewriter"></span>
+        I build websites, automation tools and <span class="typewriter-text">secure web apps</span>
       </p>
       <div class="hero-cta">
         <a href="#projects" class="btn btn-primary">View Work</a>
@@ -211,47 +202,47 @@
        ============================================ -->
   <section id="about" class="section">
     <div class="container">
-      <h2 class="section-title reveal">About Me</h2>
-      <p class="section-subtitle reveal reveal-delay-1">Developer, engineer, problem-solver</p>
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">Developer, engineer, problem-solver</p>
 
-      <div class="about-content reveal reveal-delay-1">
+      <div class="about-content">
         <div class="about-image">
           <img src="assets/images/profile.jpg" alt="Mykyta Hosalo" loading="lazy">
         </div>
 
         <div class="about-text">
-          <p class="reveal reveal-delay-2">
+          <p>
             I'm a web developer and automation engineer based in Prague. With a background in computer science from ČVUT FEL SIT, I specialize in building elegant, performant web applications and intelligent automation systems.
           </p>
 
-          <p class="reveal reveal-delay-2">
+          <p>
             My expertise spans full-stack development, from crafting responsive interfaces to designing robust backends. I'm particularly interested in AI integration, process automation, and creating solutions that make a real impact.
           </p>
 
-          <p class="reveal reveal-delay-2">
+          <p>
             Security is part of how I build, not a final checklist. I treat all input as untrusted, recompute prices and permissions on the server, verify payment webhooks, separate user roles, and prefer read-only access wherever a system only needs to look. Where a protection stands in the way, such as anti-bot checks, I choose a legitimate route over bypassing it.
           </p>
         </div>
       </div>
 
       <!-- Counters — separate row -->
-      <div class="counters reveal reveal-delay-3">
+      <div class="counters">
         <div class="counter">
-          <div class="counter-number" data-target="10" data-suffix="+">0</div>
+          <div class="counter-number">10+</div>
           <div class="counter-label">Projects</div>
         </div>
         <div class="counter">
-          <div class="counter-number" data-target="2" data-suffix="+">0</div>
+          <div class="counter-number">2+</div>
           <div class="counter-label">Years Experience</div>
         </div>
         <div class="counter">
-          <div class="counter-number" data-target="15" data-suffix="+">0</div>
+          <div class="counter-number">15+</div>
           <div class="counter-label">Clients</div>
         </div>
       </div>
 
       <!-- Tech Stack -->
-      <div class="about-tech reveal reveal-delay-3">
+      <div class="about-tech">
         <h3 class="about-subsection-title">Tech Stack</h3>
         <div class="tech-group">
           <h4 class="tech-group-title">Languages</h4>
@@ -313,66 +304,66 @@
       </div>
 
       <!-- Skill Bars -->
-      <div class="skills-section reveal reveal-delay-4">
+      <div class="skills-section">
         <h3 class="about-subsection-title">Core Skills</h3>
 
         <div class="skill-bar">
           <div class="skill-info">
             <span class="skill-name">JS (Frontend)</span>
-            <span class="skill-percent">0%</span>
+            <span class="skill-percent">90%</span>
           </div>
           <div class="skill-track">
-            <div class="skill-fill" data-level="90"></div>
+            <div class="skill-fill" style="width:90%"></div>
           </div>
         </div>
 
         <div class="skill-bar">
           <div class="skill-info">
             <span class="skill-name">Python (Backend + Automation)</span>
-            <span class="skill-percent">0%</span>
+            <span class="skill-percent">85%</span>
           </div>
           <div class="skill-track">
-            <div class="skill-fill" data-level="85"></div>
+            <div class="skill-fill" style="width:85%"></div>
           </div>
         </div>
 
         <div class="skill-bar">
           <div class="skill-info">
             <span class="skill-name">AI / ML Integration</span>
-            <span class="skill-percent">0%</span>
+            <span class="skill-percent">80%</span>
           </div>
           <div class="skill-track">
-            <div class="skill-fill" data-level="80"></div>
+            <div class="skill-fill" style="width:80%"></div>
           </div>
         </div>
 
         <div class="skill-bar">
           <div class="skill-info">
             <span class="skill-name">PHP / Backend</span>
-            <span class="skill-percent">0%</span>
+            <span class="skill-percent">75%</span>
           </div>
           <div class="skill-track">
-            <div class="skill-fill" data-level="75"></div>
+            <div class="skill-fill" style="width:75%"></div>
           </div>
         </div>
 
         <div class="skill-bar">
           <div class="skill-info">
             <span class="skill-name">Git</span>
-            <span class="skill-percent">0%</span>
+            <span class="skill-percent">73%</span>
           </div>
           <div class="skill-track">
-            <div class="skill-fill" data-level="73"></div>
+            <div class="skill-fill" style="width:73%"></div>
           </div>
         </div>
 
         <div class="skill-bar">
           <div class="skill-info">
             <span class="skill-name">Java</span>
-            <span class="skill-percent">0%</span>
+            <span class="skill-percent">50%</span>
           </div>
           <div class="skill-track">
-            <div class="skill-fill" data-level="50"></div>
+            <div class="skill-fill" style="width:50%"></div>
           </div>
         </div>
       </div>
@@ -384,12 +375,11 @@
        ============================================ -->
   <section id="projects" class="section">
     <div class="container">
-      <h2 class="section-title reveal">My Projects</h2>
+      <h2 class="section-title">My Projects</h2>
 
       <div class="projects-grid">
         <!-- Traders Care -->
-        <div class="project-card reveal reveal-delay-1" data-parallax="0.3">
-          <div class="card-shine"></div>
+        <div class="project-card">
           <div class="project-image project-image--shot"><a href="https://traderscare.io/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="assets/images/projects/traders-care.webp" alt="Traders Care website preview" width="960" height="540" loading="lazy"></a></div>
           <div class="project-content">
             <h3 class="project-title">Traders Care</h3>
@@ -410,8 +400,7 @@
         </div>
 
         <!-- mishaaattt Booking -->
-        <div class="project-card reveal reveal-delay-2" data-parallax="0.3">
-          <div class="card-shine"></div>
+        <div class="project-card">
           <div class="project-image project-image--shot"><a href="https://mishaaattt-booking.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="assets/images/projects/mishaaattt.webp" alt="mishaaattt Booking website preview" width="960" height="540" loading="lazy"></a></div>
           <div class="project-content">
             <h3 class="project-title">mishaaattt Booking</h3>
@@ -433,8 +422,7 @@
         </div>
 
         <!-- Kovalenko Booking -->
-        <div class="project-card reveal reveal-delay-3" data-parallax="0.3">
-          <div class="card-shine"></div>
+        <div class="project-card">
           <div class="project-image project-image--shot"><a href="https://kovalenko-booking-flax.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="assets/images/projects/kovalenko.webp" alt="Kovalenko Booking website preview" width="960" height="540" loading="lazy"></a></div>
           <div class="project-content">
             <h3 class="project-title">Kovalenko Booking</h3>
@@ -455,8 +443,7 @@
           </div>
         </div>
         <!-- Estate Shine Cleaning -->
-        <div class="project-card reveal reveal-delay-4" data-parallax="0.3">
-          <div class="card-shine"></div>
+        <div class="project-card">
           <div class="project-image project-image--shot"><a href="https://estate-shine.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="assets/images/projects/estate-shine.webp" alt="Estate Shine Cleaning website preview" width="960" height="540" loading="lazy"></a></div>
           <div class="project-content">
             <h3 class="project-title">Estate Shine Cleaning</h3>
@@ -478,8 +465,7 @@
         </div>
 
         <!-- Fashion Cutout Bot -->
-        <div class="project-card reveal reveal-delay-1" data-parallax="0.3">
-          <div class="card-shine"></div>
+        <div class="project-card">
           <div class="project-image">
             <svg width="72" height="72" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
               <defs><linearGradient id="g-cut" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
@@ -511,8 +497,7 @@
         </div>
 
         <!-- Shop Automation -->
-        <div class="project-card reveal reveal-delay-2" data-parallax="0.3">
-          <div class="card-shine"></div>
+        <div class="project-card">
           <div class="project-image">
             <svg width="72" height="72" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
               <defs><linearGradient id="g-shop" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
@@ -542,8 +527,7 @@
         </div>
 
         <!-- Maps Hunter -->
-        <div class="project-card reveal reveal-delay-3" data-parallax="0.3">
-          <div class="card-shine"></div>
+        <div class="project-card">
           <div class="project-image">
             <svg width="72" height="72" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
               <defs><linearGradient id="g-maps" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
@@ -570,8 +554,7 @@
         </div>
 
         <!-- Opora Set -->
-        <div class="project-card reveal reveal-delay-4" data-parallax="0.3">
-          <div class="card-shine"></div>
+        <div class="project-card">
           <div class="project-image project-image--shot"><a href="https://opora-set.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="assets/images/projects/opora-set.webp" alt="Opora Set website preview" width="960" height="540" loading="lazy"></a></div>
           <div class="project-content">
             <h3 class="project-title">Opora Set</h3>
@@ -593,8 +576,7 @@
         </div>
 
         <!-- GTA RP Server -->
-        <div class="project-card reveal reveal-delay-1" data-parallax="0.3">
-          <div class="card-shine"></div>
+        <div class="project-card">
           <div class="project-image">
             <svg width="72" height="72" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
               <defs><linearGradient id="g-gta" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
@@ -636,11 +618,11 @@
        ============================================ -->
   <section id="services" class="section">
     <div class="container">
-      <h2 class="section-title reveal">Services</h2>
+      <h2 class="section-title">Services</h2>
 
       <div class="services-grid">
         <!-- Web Development -->
-        <div class="service-box reveal reveal-delay-1">
+        <div class="service-box">
           <div class="service-icon">
             <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
           </div>
@@ -651,7 +633,7 @@
         </div>
 
         <!-- Automation -->
-        <div class="service-box reveal reveal-delay-2">
+        <div class="service-box">
           <div class="service-icon">
             <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
           </div>
@@ -662,7 +644,7 @@
         </div>
 
         <!-- AI Integration -->
-        <div class="service-box reveal reveal-delay-3">
+        <div class="service-box">
           <div class="service-icon">
             <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
           </div>
@@ -673,7 +655,7 @@
         </div>
 
         <!-- Secure Development -->
-        <div class="service-box reveal reveal-delay-4">
+        <div class="service-box">
           <div class="service-icon">
             <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
           </div>
@@ -691,10 +673,10 @@
        ============================================ -->
   <section id="contact" class="section">
     <div class="container">
-      <h2 class="section-title reveal">Let's Work Together</h2>
+      <h2 class="section-title">Let's Work Together</h2>
 
       <div class="contact-wrapper">
-        <form class="contact-form reveal reveal-delay-1" id="contactForm">
+        <form class="contact-form" id="contactForm">
           <div class="form-group">
             <label for="name">Name</label>
             <input type="text" id="name" name="name" required placeholder="Your name">
@@ -713,7 +695,7 @@
           <button type="submit" class="submit-btn">Send Message</button>
         </form>
 
-        <div class="reveal reveal-delay-2">
+        <div>
           <p style="text-align: center; margin-bottom: 2rem; color: var(--text-secondary);">
             Or reach out directly through social media
           </p>
@@ -740,7 +722,6 @@
   <!-- ============================================
        SCRIPTS
        ============================================ -->
-  <script src="js/cursor.js"></script>
   <script src="js/theme.js"></script>
   <script src="js/carousel.js"></script>
   <script src="js/animations.js"></script>

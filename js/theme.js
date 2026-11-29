@@ -20,8 +20,12 @@ class ThemeSwitcher {
   setTheme(theme) {
     if (!this.themes.includes(theme)) return;
 
-    document.documentElement.setAttribute('data-theme', theme);
+    const root = document.documentElement;
+    root.classList.add('theme-switching');
+    root.setAttribute('data-theme', theme);
     localStorage.setItem('portfolio-theme', theme);
+    clearTimeout(this.switchTimer);
+    this.switchTimer = setTimeout(() => root.classList.remove('theme-switching'), 350);
 
     // Update active dot in nav (desktop)
     document.querySelectorAll('.theme-dot').forEach(btn => {

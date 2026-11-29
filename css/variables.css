@@ -4,8 +4,15 @@
    ============================================ */
 
 :root {
-  /* Transition for theme switching */
-  --theme-transition: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --transition-ui:
+    background-color 150ms var(--ease-out),
+    border-color 150ms var(--ease-out),
+    color 150ms var(--ease-out),
+    box-shadow 150ms var(--ease-out),
+    opacity 150ms var(--ease-out),
+    transform 160ms var(--ease-out);
 }
 
 /* ☀️ LIGHT THEME */
@@ -35,8 +42,6 @@
   --shadow-card: 0 8px 30px rgba(0, 0, 0, 0.08);
   --shadow-card-hover: 0 16px 50px rgba(0, 0, 0, 0.15);
 
-  --cursor-dot: #18181b;
-  --cursor-ring: #2563eb;
 
   --gradient-hero: linear-gradient(135deg, #fafafa 0%, #e8f0fe 100%);
   --gradient-accent: linear-gradient(135deg, #2563eb, #7c3aed);
@@ -75,8 +80,6 @@
   --shadow-card: 0 8px 30px rgba(124, 58, 237, 0.1);
   --shadow-card-hover: 0 16px 50px rgba(124, 58, 237, 0.2);
 
-  --cursor-dot: #e9d5ff;
-  --cursor-ring: #7c3aed;
 
   --gradient-hero: linear-gradient(135deg, #0a0a0f 0%, #1a0a2e 100%);
   --gradient-accent: linear-gradient(135deg, #7c3aed, #06b6d4);
@@ -115,8 +118,6 @@
   --shadow-card: 0 0 20px rgba(0, 255, 135, 0.08);
   --shadow-card-hover: 0 0 40px rgba(0, 255, 135, 0.15);
 
-  --cursor-dot: #00ff87;
-  --cursor-ring: #00ff87;
 
   --gradient-hero: linear-gradient(135deg, #000000 0%, #001a0d 100%);
   --gradient-accent: linear-gradient(135deg, #00ff87, #00cc6a);
@@ -155,8 +156,6 @@
   --shadow-card: 4px 4px 0 #c8b8a0;
   --shadow-card-hover: 6px 6px 0 #a89880;
 
-  --cursor-dot: #ff3b00;
-  --cursor-ring: #ff3b00;
 
   --gradient-hero: linear-gradient(135deg, #f5e6d0 0%, #ffeedd 100%);
   --gradient-accent: linear-gradient(135deg, #ff3b00, #ff6b00);

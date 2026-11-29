@@ -2,9 +2,6 @@
    BASE STYLES — Reset, Typography, Utilities
    ============================================ */
 
-/* Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600;700&family=Press+Start+2P&display=swap');
-
 /* Reset */
 *,
 *::before,
@@ -27,18 +24,18 @@ body {
   color: var(--text-primary);
   line-height: 1.6;
   overflow-x: hidden;
-  transition:
-    background-color var(--theme-transition),
-    color var(--theme-transition);
 }
 
-/* Theme transition on all elements */
-*:not(.no-transition) {
+/* Colours fade only while the theme is being switched, so hovers stay instant */
+html.theme-switching,
+html.theme-switching *,
+html.theme-switching *::before,
+html.theme-switching *::after {
   transition:
-    background-color var(--theme-transition),
-    color var(--theme-transition),
-    border-color var(--theme-transition),
-    box-shadow var(--theme-transition);
+    background-color 300ms ease,
+    color 300ms ease,
+    border-color 300ms ease,
+    box-shadow 300ms ease !important;
 }
 
 /* Scrollbar */
@@ -73,6 +70,7 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 700;
   line-height: 1.2;
   letter-spacing: -0.02em;
+  text-wrap: balance;
 }
 
 h1 { font-size: clamp(2.5rem, 6vw, 5rem); }
@@ -84,12 +82,13 @@ p {
   font-size: clamp(1rem, 1.2vw, 1.125rem);
   color: var(--text-secondary);
   line-height: 1.7;
+  text-wrap: pretty;
 }
 
 a {
   color: var(--accent);
   text-decoration: none;
-  transition: color 200ms ease;
+  transition: color 150ms var(--ease-out);
 }
 
 a:hover {
@@ -160,10 +159,13 @@ a:hover {
   font-weight: 600;
   font-size: 1rem;
   border: none;
-  cursor: none;
   position: relative;
   overflow: hidden;
-  transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  transition: var(--transition-ui);
+}
+
+.btn:active {
+  transform: scale(0.97);
 }
 
 .btn-primary {
@@ -173,8 +175,6 @@ a:hover {
 
 .btn-primary:hover {
   background: var(--accent-hover);
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-lg);
 }
 
 .btn-outline {
@@ -185,24 +185,6 @@ a:hover {
 
 .btn-outline:hover {
   background: var(--accent-light);
-  transform: translateY(-2px);
-}
-
-/* Ripple effect for Light theme */
-[data-theme="light"] .btn::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(circle, rgba(255,255,255,0.3) 10%, transparent 10%);
-  transform: scale(10);
-  opacity: 0;
-  transition: transform 500ms, opacity 500ms;
-}
-
-[data-theme="light"] .btn:active::after {
-  transform: scale(0);
-  opacity: 1;
-  transition: 0s;
 }
 
 /* Terminal theme buttons */
@@ -229,7 +211,6 @@ a:hover {
 }
 
 [data-theme="retro"] .btn:hover {
-  transform: translate(-2px, -2px);
   box-shadow: 5px 5px 0 #2c2c2c;
 }
 
@@ -274,26 +255,6 @@ a:hover {
 }
 
 /* ============================================
-   ANIMATIONS — Scroll reveal
-   ============================================ */
-
-.reveal {
-  opacity: 0;
-  transform: translateY(40px);
-  transition: opacity 600ms ease, transform 600ms ease;
-}
-
-.reveal.active {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.reveal-delay-1 { transition-delay: 100ms; }
-.reveal-delay-2 { transition-delay: 200ms; }
-.reveal-delay-3 { transition-delay: 300ms; }
-.reveal-delay-4 { transition-delay: 400ms; }
-
-/* ============================================
    RESPONSIVE
    ============================================ */
 
@@ -322,12 +283,7 @@ a:hover {
    TOUCH / MOBILE OPTIMIZATIONS
    ============================================ */
 
-/* Restore cursor on touch devices — cursor: none only makes sense on desktop */
 @media (pointer: coarse) {
-  * {
-    cursor: auto !important;
-  }
-
   /* Better tap targets — min 44px Apple HIG recommendation */
   a,
   button,
@@ -346,23 +302,6 @@ a:hover {
   .theme-dot {
     min-height: 28px;
     min-width: 28px;
-  }
-
-  /* Remove hover transforms on touch (no hover state anyway) */
-  .project-card:hover,
-  .service-box:hover,
-  .tech-tag:hover,
-  .project-link:hover,
-  .social-link:hover,
-  .btn:hover,
-  .btn-primary:hover,
-  .btn-outline:hover {
-    transform: none;
-  }
-
-  /* Disable 3D tilt on touch */
-  .project-card {
-    transform: none !important;
   }
 }
 

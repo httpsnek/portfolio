@@ -173,7 +173,6 @@ class ThemeCarousel {
     setTimeout(() => {
       welcomeScreen.style.display = 'none';
       this._entering = false;
-      if (typeof initScrollReveal === 'function') initScrollReveal();
     }, 700);
   }
 }

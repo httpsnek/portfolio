@@ -16,7 +16,6 @@ nav {
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
   z-index: 9998;
-  transition: all 300ms ease;
 }
 
 .nav-logo {
@@ -24,7 +23,6 @@ nav {
   font-weight: 800;
   color: var(--text-primary);
   letter-spacing: -0.02em;
-  cursor: none;
   text-decoration: none;
 }
 
@@ -45,11 +43,11 @@ nav {
   text-decoration: none;
   font-weight: 500;
   position: relative;
-  transition: color 300ms ease;
+  transition: color 150ms var(--ease-out);
   overflow: hidden;
 }
 
-/* Hover underline - draws left to right with bounce */
+/* Hover underline - draws left to right */
 .nav-link::after {
   content: '';
   position: absolute;
@@ -58,7 +56,7 @@ nav {
   width: 0;
   height: 2px;
   background: var(--accent);
-  transition: width 400ms cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  transition: width 200ms var(--ease-out);
 }
 
 .nav-link:hover {
@@ -89,21 +87,19 @@ nav {
   height: 16px;
   border-radius: 50%;
   border: 1.5px solid transparent;
-  cursor: none;
-  transition: all 300ms ease;
+  transition: var(--transition-ui);
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-.theme-dot:hover {
-  transform: scale(1.2);
+.theme-dot:active {
+  transform: scale(0.9);
 }
 
 .theme-dot.active {
   border-color: var(--text-primary);
-  box-shadow: 0 0 8px var(--accent-glow);
-  transform: scale(1.15);
+  box-shadow: 0 0 0 3px var(--accent-light);
 }
 
 .theme-dot[data-theme="light"] {
@@ -130,7 +126,6 @@ nav {
   display: none;
   flex-direction: column;
   gap: 5px;
-  cursor: none;
   background: none;
   border: none;
   padding: 4px;
@@ -141,7 +136,7 @@ nav {
   height: 2px;
   background: var(--text-primary);
   border-radius: 2px;
-  transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  transition: transform 200ms var(--ease-out), opacity 150ms var(--ease-out);
   transform-origin: center;
 }
 
@@ -181,14 +176,9 @@ nav {
   width: 200%;
   height: 200%;
   background: radial-gradient(circle at 30% 40%, var(--accent-glow) 0%, transparent 50%);
-  animation: hero-glow 6s ease-in-out infinite;
   pointer-events: none;
 }
 
-@keyframes hero-glow {
-  0%, 100% { transform: translate(0, 0); }
-  50% { transform: translate(10%, 10%); }
-}
 
 .hero-content {
   position: relative;
@@ -197,6 +187,7 @@ nav {
   max-width: 900px;
   margin: 0 auto;
   padding: 0 2rem;
+  animation: hero-in 400ms var(--ease-out);
 }
 
 .hero-greeting {
@@ -205,8 +196,6 @@ nav {
   text-transform: uppercase;
   letter-spacing: 0.15em;
   margin-bottom: 1rem;
-  opacity: 0;
-  animation: hero-fade-in 600ms ease forwards 200ms;
 }
 
 .hero-name {
@@ -216,8 +205,6 @@ nav {
   letter-spacing: -0.03em;
   line-height: 1.1;
   margin-bottom: 1.5rem;
-  opacity: 0;
-  animation: hero-fade-in 600ms ease forwards 400ms;
 }
 
 .hero-subtitle {
@@ -225,8 +212,6 @@ nav {
   color: var(--text-secondary);
   margin-bottom: 2.5rem;
   font-weight: 400;
-  opacity: 0;
-  animation: hero-fade-in 600ms ease forwards 600ms;
 }
 
 .typewriter-text {
@@ -239,8 +224,6 @@ nav {
   gap: 1.5rem;
   justify-content: center;
   flex-wrap: wrap;
-  opacity: 0;
-  animation: hero-fade-in 600ms ease forwards 800ms;
 }
 
 .hero-scroll {
@@ -248,30 +231,16 @@ nav {
   bottom: 2rem;
   left: 50%;
   transform: translateX(-50%);
-  opacity: 0;
-  animation: hero-fade-in 600ms ease forwards 1000ms;
 }
 
 .scroll-arrow {
   font-size: 1.5rem;
   color: var(--text-secondary);
-  animation: scroll-bounce 2s ease-in-out infinite;
+  line-height: 0;
 }
 
-@keyframes scroll-bounce {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(10px); }
-}
-
-@keyframes hero-fade-in {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+@keyframes hero-in {
+  from { opacity: 0; }
 }
 
 /* ============================================
@@ -345,14 +314,13 @@ nav {
   font-weight: 600;
   font-size: 0.85rem;
   color: var(--text-primary);
-  transition: all 300ms ease;
+  transition: var(--transition-ui);
 }
 
 .tech-tag:hover {
   background: var(--accent-light);
   border-color: var(--accent);
   color: var(--accent);
-  transform: translateY(-3px);
 }
 
 /* ============================================
@@ -397,10 +365,8 @@ nav {
 
 .skill-fill {
   height: 100%;
-  width: 0;
   background: var(--gradient-accent);
   border-radius: 4px;
-  transition: width 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   position: relative;
 }
 
@@ -478,27 +444,18 @@ nav {
 }
 
 .project-card {
+  display: flex;
+  flex-direction: column;
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: 12px;
   overflow: hidden;
-  transition: all 400ms cubic-bezier(0.4, 0, 0.2, 1);
-  cursor: none;
+  transition: var(--transition-ui);
   position: relative;
 }
 
 .project-card:hover {
-  transform: translateY(-8px);
-  box-shadow: var(--shadow-card-hover);
   border-color: var(--accent);
-}
-
-.card-shine {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  z-index: 1;
-  border-radius: 12px;
 }
 
 .project-image {
@@ -514,6 +471,9 @@ nav {
 }
 
 .project-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
   padding: 2rem;
 }
 
@@ -538,6 +498,10 @@ nav {
   margin-bottom: 1.5rem;
 }
 
+.project-card .project-tags:last-child {
+  margin-bottom: 0;
+}
+
 .project-tag {
   display: inline-block;
   padding: 0.4rem 0.8rem;
@@ -553,6 +517,7 @@ nav {
 .project-links {
   display: flex;
   gap: 1rem;
+  margin-top: auto;
 }
 
 .project-link {
@@ -563,15 +528,19 @@ nav {
   border-radius: 6px;
   font-weight: 600;
   font-size: 0.85rem;
-  cursor: none;
-  transition: all 300ms ease;
+  transition: var(--transition-ui);
   text-decoration: none;
   display: inline-block;
 }
 
 .project-link:hover {
   background: var(--accent-hover);
-  transform: translateY(-2px);
+}
+
+.project-link:active,
+.submit-btn:active,
+.social-link:active {
+  transform: scale(0.97);
 }
 
 .project-link.github {
@@ -603,14 +572,11 @@ nav {
   background: var(--bg-secondary);
   border: 1px solid var(--border);
   border-radius: 12px;
-  transition: all 400ms cubic-bezier(0.4, 0, 0.2, 1);
-  cursor: none;
+  transition: var(--transition-ui);
 }
 
 .service-box:hover {
-  transform: translateY(-8px);
   border-color: var(--accent);
-  box-shadow: var(--shadow-card-hover);
 }
 
 .service-icon {
@@ -671,7 +637,7 @@ nav {
   color: var(--text-primary);
   font-family: inherit;
   font-size: 1rem;
-  transition: all 300ms ease;
+  transition: var(--transition-ui);
 }
 
 .form-group input:focus,
@@ -695,15 +661,12 @@ nav {
   border-radius: 8px;
   font-weight: 600;
   font-size: 1rem;
-  cursor: none;
-  transition: all 300ms ease;
+  transition: var(--transition-ui);
   width: 100%;
 }
 
 .submit-btn:hover {
   background: var(--accent-hover);
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-lg);
 }
 
 .social-links {
@@ -725,161 +688,12 @@ nav {
   color: var(--accent);
   text-decoration: none;
   font-size: 1.25rem;
-  transition: all 300ms ease;
-  cursor: none;
+  transition: var(--transition-ui);
 }
 
 .social-link:hover {
   background: var(--accent);
   color: var(--text-inverse);
-  transform: translateY(-4px) scale(1.1);
-}
-
-/* ============================================
-   SMOOTH PAGE TRANSITIONS
-   ============================================ */
-
-.section {
-  opacity: 1;
-}
-
-.section.section-transitioning {
-  animation: sectionFadeIn 600ms ease forwards;
-}
-
-@keyframes sectionFadeIn {
-  from {
-    opacity: 0.3;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* ============================================
-   DARK THEME — Floating Particles
-   ============================================ */
-
-.particles-container {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
-  overflow: hidden;
-}
-
-.particle {
-  position: absolute;
-  width: 3px;
-  height: 3px;
-  background: var(--accent);
-  border-radius: 50%;
-  opacity: 0;
-  pointer-events: none;
-}
-
-[data-theme="dark"] .particles-container {
-  display: block;
-}
-
-[data-theme="light"] .particles-container,
-[data-theme="terminal"] .particles-container,
-[data-theme="retro"] .particles-container {
-  display: none;
-}
-
-/* ============================================
-   RETRO — Channel Switch Effect
-   ============================================ */
-
-.retro-static-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 9998;
-  pointer-events: none;
-  opacity: 0;
-  background: repeating-linear-gradient(
-    0deg,
-    rgba(0, 0, 0, 0.15) 0px,
-    rgba(0, 0, 0, 0.15) 1px,
-    transparent 1px,
-    transparent 2px
-  );
-  mix-blend-mode: multiply;
-}
-
-.retro-static-overlay.active {
-  animation: retroStatic 300ms steps(4) forwards;
-}
-
-@keyframes retroStatic {
-  0% { opacity: 1; background-position: 0 0; }
-  25% { opacity: 0.8; background-position: 2px 3px; }
-  50% { opacity: 0.6; background-position: -1px 1px; }
-  75% { opacity: 0.3; background-position: 1px -2px; }
-  100% { opacity: 0; background-position: 0 0; }
-}
-
-/* ============================================
-   TERMINAL — Line-by-line print
-   ============================================ */
-
-[data-theme="terminal"] .terminal-type {
-  overflow: hidden;
-  border-right: 2px solid var(--accent);
-  white-space: nowrap;
-  width: 0;
-  animation: terminalType 0.8s steps(30) forwards, terminalBlinkCaret 0.75s step-end 3;
-}
-
-@keyframes terminalType {
-  from { width: 0; }
-  to { width: 100%; }
-}
-
-@keyframes terminalBlinkCaret {
-  from, to { border-color: transparent; }
-  50% { border-color: var(--accent); }
-}
-
-/* ============================================
-   MAGNETIC BUTTON (Light theme only)
-   ============================================ */
-
-[data-theme="light"] .btn.magnetic {
-  transition: transform 200ms ease;
-}
-
-/* ============================================
-   INK DROP CURSOR — Light Theme
-   ============================================ */
-
-.ink-splash {
-  position: fixed;
-  pointer-events: none;
-  z-index: 99996;
-  border-radius: 50%;
-  background: var(--accent);
-  opacity: 0.6;
-  transform: translate(-50%, -50%) scale(0);
-  animation: inkSplash 400ms ease-out forwards;
-}
-
-@keyframes inkSplash {
-  0% {
-    transform: translate(-50%, -50%) scale(0);
-    opacity: 0.6;
-  }
-  50% {
-    transform: translate(-50%, -50%) scale(1);
-    opacity: 0.3;
-  }
-  100% {
-    transform: translate(-50%, -50%) scale(1.5);
-    opacity: 0;
-  }
 }
 
 /* ============================================
@@ -1253,11 +1067,6 @@ nav {
     gap: 1.25rem;
   }
 
-  .project-card {
-    /* Remove 3D tilt on touch */
-    transform: none !important;
-  }
-
   .project-content {
     padding: 1.25rem;
   }
@@ -1344,11 +1153,6 @@ nav {
 .project-image--shot img {
   object-fit: cover;
   object-position: top center;
-  transition: transform 500ms cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.project-card:hover .project-image--shot img {
-  transform: scale(1.04);
 }
 
 .project-security {
@@ -1380,4 +1184,14 @@ nav {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--text-tertiary);
+}
+
+.about-text p,
+.service-description {
+  max-width: 65ch;
+}
+
+.counter-number,
+.skill-percent {
+  font-variant-numeric: tabular-nums;
 }
