@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfolio - Web Developer & Automation Engineer</title>
-  <meta name="description" content="Web developer and automation engineer based in Prague. Building stunning web experiences and intelligent automation systems.">
+  <meta name="description" content="Web developer and automation engineer based in Prague. Building secure web experiences and intelligent automation systems.">
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/variables.css">
@@ -227,6 +227,10 @@
           <p class="reveal reveal-delay-2">
             My expertise spans full-stack development, from crafting responsive interfaces to designing robust backends. I'm particularly interested in AI integration, process automation, and creating solutions that make a real impact.
           </p>
+
+          <p class="reveal reveal-delay-2">
+            Security is part of how I build, not a final checklist. I treat all input as untrusted, recompute prices and permissions on the server, verify payment webhooks, separate user roles, and prefer read-only access wherever a system only needs to look. Where a protection stands in the way, such as anti-bot checks, I choose a legitimate route over bypassing it.
+          </p>
         </div>
       </div>
 
@@ -241,7 +245,7 @@
           <div class="counter-label">Years Experience</div>
         </div>
         <div class="counter">
-          <div class="counter-number" data-target="5" data-suffix="+">0</div>
+          <div class="counter-number" data-target="15" data-suffix="+">0</div>
           <div class="counter-label">Clients</div>
         </div>
       </div>
@@ -249,14 +253,62 @@
       <!-- Tech Stack -->
       <div class="about-tech reveal reveal-delay-3">
         <h3 class="about-subsection-title">Tech Stack</h3>
-        <div class="tech-stack">
-          <span class="tech-tag">HTML</span>
-          <span class="tech-tag">CSS</span>
-          <span class="tech-tag">JavaScript</span>
-          <span class="tech-tag">Python</span>
-          <span class="tech-tag">PHP</span>
-          <span class="tech-tag">Java</span>
-          <span class="tech-tag">AI/ML</span>
+        <div class="tech-group">
+          <h4 class="tech-group-title">Languages</h4>
+          <div class="tech-stack">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">PHP</span>
+            <span class="tech-tag">Java</span>
+            <span class="tech-tag">SQL</span>
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+          </div>
+        </div>
+        <div class="tech-group">
+          <h4 class="tech-group-title">Frontend &amp; Web</h4>
+          <div class="tech-stack">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Next.js</span>
+            <span class="tech-tag">REST API</span>
+          </div>
+        </div>
+        <div class="tech-group">
+          <h4 class="tech-group-title">Backend &amp; Databases</h4>
+          <div class="tech-stack">
+            <span class="tech-tag">FastAPI</span>
+            <span class="tech-tag">Prisma</span>
+            <span class="tech-tag">SQLAlchemy</span>
+            <span class="tech-tag">PostgreSQL / relational DBs</span>
+          </div>
+        </div>
+        <div class="tech-group">
+          <h4 class="tech-group-title">Automation, Bots &amp; Scraping</h4>
+          <div class="tech-stack">
+            <span class="tech-tag">Telegram bots (aiogram, Telethon, Pyrogram)</span>
+            <span class="tech-tag">Telegram Mini Apps / WebApps</span>
+            <span class="tech-tag">n8n</span>
+            <span class="tech-tag">Selenium</span>
+            <span class="tech-tag">httpx / aiohttp</span>
+            <span class="tech-tag">Proxies &amp; anti-bot bypass</span>
+            <span class="tech-tag">LLM APIs (OpenAI, Gemini, Claude)</span>
+          </div>
+        </div>
+        <div class="tech-group">
+          <h4 class="tech-group-title">Tools &amp; Testing</h4>
+          <div class="tech-stack">
+            <span class="tech-tag">Git (GitHub / GitLab)</span>
+            <span class="tech-tag">Docker</span>
+            <span class="tech-tag">pytest</span>
+            <span class="tech-tag">JUnit 5</span>
+          </div>
+        </div>
+        <div class="tech-group">
+          <h4 class="tech-group-title">Security</h4>
+          <div class="tech-stack">
+            <span class="tech-tag">Web Security</span>
+          </div>
         </div>
       </div>
 
@@ -335,8 +387,30 @@
       <h2 class="section-title reveal">My Projects</h2>
 
       <div class="projects-grid">
-        <!-- mishaaattt Booking -->
+        <!-- Traders Care -->
         <div class="project-card reveal reveal-delay-1" data-parallax="0.3">
+          <div class="card-shine"></div>
+          <div class="project-image project-image--shot"><a href="https://traderscare.io/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="assets/images/projects/traders-care.webp" alt="Traders Care website preview" width="960" height="540" loading="lazy"></a></div>
+          <div class="project-content">
+            <h3 class="project-title">Traders Care</h3>
+            <p class="project-description">
+              A trading journal and analytics platform for prop-firm and independent traders, where I worked as the UI/UX designer. I redesigned the landing page and refined the platform's core screens: the trade journal, new-trade form, full trade page and shareable trade image. The work follows a single design system with dark and light themes and English, Russian and Ukrainian versions, and was handed over as working code on the client's Next.js stack.
+            </p>
+            <p class="project-security"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><span>Trust up front: the landing gives read-only broker access its own Security section, so users see what the platform can and cannot touch before signing up.</span></p>
+            <div class="project-tags">
+              <span class="project-tag">UI/UX Design</span>
+              <span class="project-tag">Design System</span>
+              <span class="project-tag">Next.js</span>
+              <span class="project-tag">Tailwind</span>
+            </div>
+            <div class="project-links">
+              <a href="https://traderscare.io/" target="_blank" rel="noopener noreferrer" class="project-link">View Live</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- mishaaattt Booking -->
+        <div class="project-card reveal reveal-delay-2" data-parallax="0.3">
           <div class="card-shine"></div>
           <div class="project-image project-image--shot"><a href="https://mishaaattt-booking.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="assets/images/projects/mishaaattt.webp" alt="mishaaattt Booking website preview" width="960" height="540" loading="lazy"></a></div>
           <div class="project-content">
@@ -344,6 +418,7 @@
             <p class="project-description">
               A booking card for a touring tattoo artist: clients describe the piece, pick a placement, attach up to five reference images and choose a slot from the artist's guest-spot schedule. Requests and free slots live in the artist's own Google Sheet through an Apps Script backend, so there is no server to maintain. Built as a static page with no build step and a deliberately quiet charcoal design.
             </p>
+            <p class="project-security"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><span>No server of my own to attack: requests go straight to the artist's Google Sheet. Locked writes prevent double-booking, and security headers (nosniff, referrer policy, frame protection) are set on every response.</span></p>
             <div class="project-tags">
               <span class="project-tag">HTML</span>
               <span class="project-tag">CSS</span>
@@ -358,7 +433,7 @@
         </div>
 
         <!-- Kovalenko Booking -->
-        <div class="project-card reveal reveal-delay-2" data-parallax="0.3">
+        <div class="project-card reveal reveal-delay-3" data-parallax="0.3">
           <div class="card-shine"></div>
           <div class="project-image project-image--shot"><a href="https://kovalenko-booking-flax.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="assets/images/projects/kovalenko.webp" alt="Kovalenko Booking website preview" width="960" height="540" loading="lazy"></a></div>
           <div class="project-content">
@@ -366,6 +441,7 @@
             <p class="project-description">
               A minimalist booking page for a Berlin tattoo artist. It replaces a back-and-forth in DMs with one structured request: idea, placement, references, an availability picker fed from the artist's own spreadsheet, and an optional deposit step. The page is plain HTML, CSS and ES modules, with all design tokens in a single file and owner settings in one small config.
             </p>
+            <p class="project-security"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><span>No server of my own to attack: requests go straight to the artist's Google Sheet. Locked writes prevent double-booking, and security headers (nosniff, referrer policy, frame protection) are set on every response.</span></p>
             <div class="project-tags">
               <span class="project-tag">HTML</span>
               <span class="project-tag">CSS</span>
@@ -379,7 +455,7 @@
           </div>
         </div>
         <!-- Estate Shine Cleaning -->
-        <div class="project-card reveal reveal-delay-3" data-parallax="0.3">
+        <div class="project-card reveal reveal-delay-4" data-parallax="0.3">
           <div class="card-shine"></div>
           <div class="project-image project-image--shot"><a href="https://estate-shine.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="assets/images/projects/estate-shine.webp" alt="Estate Shine Cleaning website preview" width="960" height="540" loading="lazy"></a></div>
           <div class="project-content">
@@ -387,6 +463,7 @@
             <p class="project-description">
               A marketing and booking website for a premium home cleaning service in Sacramento, CA, built from scratch in vanilla HTML/CSS/JS. Features an interactive SVG floor-plan checklist that shows exactly what gets cleaned room by room, a draggable before/after comparison slider with real client photos, and live online booking through an embedded BookingKoala widget.
             </p>
+            <p class="project-security"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><span>Static site with no backend or database of its own; booking and client data stay with the third-party booking provider.</span></p>
             <div class="project-tags">
               <span class="project-tag">HTML</span>
               <span class="project-tag">CSS</span>
@@ -401,7 +478,7 @@
         </div>
 
         <!-- Fashion Cutout Bot -->
-        <div class="project-card reveal reveal-delay-4" data-parallax="0.3">
+        <div class="project-card reveal reveal-delay-1" data-parallax="0.3">
           <div class="card-shine"></div>
           <div class="project-image">
             <svg width="72" height="72" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -422,6 +499,7 @@
             <p class="project-description">
               A Telegram bot that turns any product photo — a marketplace listing, a photo on a model, a phone snapshot — into a clean transparent PNG of just the garment. A two-stage pipeline (generative extraction + local matting) understands <em>what</em> to cut out, not just how to remove a background, and auto-skips the paid AI step whenever a photo is already studio-clean to keep costs down.
             </p>
+            <p class="project-security"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><span>Scraping stops where protection starts: it does not bypass anti-bot defenses, and the iOS Shortcut reads pages in the user's own browser instead.</span></p>
             <div class="project-tags">
               <span class="project-tag">Python</span>
               <span class="project-tag">aiogram</span>
@@ -433,7 +511,7 @@
         </div>
 
         <!-- Shop Automation -->
-        <div class="project-card reveal reveal-delay-1" data-parallax="0.3">
+        <div class="project-card reveal reveal-delay-2" data-parallax="0.3">
           <div class="card-shine"></div>
           <div class="project-image">
             <svg width="72" height="72" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -452,6 +530,7 @@
             <p class="project-description">
               A Telegram bot that automates product listing for a live shoe & streetwear store on Tilda — from donor photos to a published catalog card. Involved reverse-engineering the undocumented CommerceML sync protocol from scratch and building an idempotent CSV pipeline for the data it can't carry, cutting per-listing work from ~10 manual fields to a couple of Telegram messages.
             </p>
+            <p class="project-security"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><span>Dropped an admin-login automation that ran into reCAPTCHA rather than bypass it. Deterministic IDs make every re-publish idempotent, so retries never create duplicates.</span></p>
             <div class="project-tags">
               <span class="project-tag">Python</span>
               <span class="project-tag">aiogram</span>
@@ -463,7 +542,7 @@
         </div>
 
         <!-- Maps Hunter -->
-        <div class="project-card reveal reveal-delay-2" data-parallax="0.3">
+        <div class="project-card reveal reveal-delay-3" data-parallax="0.3">
           <div class="card-shine"></div>
           <div class="project-image">
             <svg width="72" height="72" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -479,6 +558,7 @@
             <p class="project-description">
               An end-to-end outreach platform that finds local businesses with broken or missing websites via Google Maps, generates a personalized demo redesign for each one, and sends cold outreach with real proof instead of a bare promise — over WhatsApp and CAN-SPAM-compliant email, with a dashboard for manual review before anything goes out.
             </p>
+            <p class="project-security"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><span>Operator dashboard sits behind Cloudflare Tunnel with Basic Auth, nothing is sent without manual approval, and email follows CAN-SPAM with SPF, DKIM and DMARC. The database is updated, never destructively deleted.</span></p>
             <div class="project-tags">
               <span class="project-tag">Python</span>
               <span class="project-tag">Playwright</span>
@@ -490,7 +570,7 @@
         </div>
 
         <!-- Opora Set -->
-        <div class="project-card reveal reveal-delay-3" data-parallax="0.3">
+        <div class="project-card reveal reveal-delay-4" data-parallax="0.3">
           <div class="card-shine"></div>
           <div class="project-image project-image--shot"><a href="https://opora-set.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="assets/images/projects/opora-set.webp" alt="Opora Set website preview" width="960" height="540" loading="lazy"></a></div>
           <div class="project-content">
@@ -498,6 +578,7 @@
             <p class="project-description">
               A full B2B/B2C e-commerce platform for a welding & abrasive tools retailer, built from scratch — storefront, admin panel, wholesale approval flow, payments and delivery integration. Includes a bulk supplier-catalog importer that handles messy real-world spreadsheets and forensically recovers product photos embedded as legacy binary objects in old .xls files.
             </p>
+            <p class="project-security"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><span>Passwords hashed with bcrypt, sessions via iron-session, and RETAIL / WHOLESALE / ADMIN roles kept apart. Prices and stock are always recomputed on the server, and LiqPay webhooks are signature-verified and idempotent.</span></p>
             <div class="project-tags">
               <span class="project-tag">Next.js</span>
               <span class="project-tag">TypeScript</span>
@@ -512,7 +593,7 @@
         </div>
 
         <!-- GTA RP Server -->
-        <div class="project-card reveal reveal-delay-4" data-parallax="0.3">
+        <div class="project-card reveal reveal-delay-1" data-parallax="0.3">
           <div class="card-shine"></div>
           <div class="project-image">
             <svg width="72" height="72" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -535,6 +616,7 @@
             <p class="project-description">
               A commercial GTA Online-style roleplay server for FiveM, built from scratch — infrastructure, deployment, in-game economy, criminal subsystems, and a fair, non-pay-to-win monetization model designed for realistic growth from 0 to 100+ concurrent players. Resources are strictly separated by origin (vendored framework code is never touched directly, custom logic lives in its own layer), and the entire database schema is version-controlled as sequential SQL migrations for a fully reproducible environment.
             </p>
+            <p class="project-security"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><span>Hardened operations: systemd auto-restart, nightly database backups via cron, SSH-based deploys, and vendored framework code that is never edited in place. The schema lives in versioned migrations.</span></p>
             <div class="project-tags">
               <span class="project-tag">Lua</span>
               <span class="project-tag">FiveM / Qbox</span>
@@ -587,6 +669,17 @@
           <h3 class="service-title">AI Integration</h3>
           <p class="service-description">
             Integrating cutting-edge AI tools into your projects. From chat-bots to intelligent content analysis, I leverage AI to create smarter solutions.
+          </p>
+        </div>
+
+        <!-- Secure Development -->
+        <div class="service-box reveal reveal-delay-4">
+          <div class="service-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <h3 class="service-title">Secure Development</h3>
+          <p class="service-description">
+            Every project I deliver is built with security in mind: authentication and role separation, server-side validation, verified payment callbacks, safe deployment and backups. No unnecessary access, no shortcuts around protections.
           </p>
         </div>
       </div>

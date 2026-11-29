@@ -227,7 +227,8 @@ document.addEventListener('DOMContentLoaded', () => {
       'websites',
       'automation tools',
       'AI solutions',
-      'web platforms'
+      'web platforms',
+      'secure web apps'
     ]);
   }
 
