@@ -212,15 +212,15 @@
 
         <div class="about-text">
           <p>
-            I'm a web developer and automation engineer based in Prague. With a background in computer science from ČVUT FEL SIT, I specialize in building elegant, performant web applications and intelligent automation systems.
+            I'm a web developer and automation engineer based in Prague, with a computer science background from ČVUT FEL SIT. I build web products end to end: interfaces, backends and databases, plus the bots and scrapers that automate the work around them.
           </p>
 
           <p>
-            My expertise spans full-stack development, from crafting responsive interfaces to designing robust backends. I'm particularly interested in AI integration, process automation, and creating solutions that make a real impact.
+            Recent work includes an e-commerce platform for a welding supplier, Telegram bots that turn a photo or a product link into a finished catalog card, and a system that finds businesses with broken websites and sends them a personalized redesign. I add AI only where it removes manual work, and keep it cheap and predictable: the cutout bot skips the paid model whenever a photo is already clean.
           </p>
 
           <p>
-            Security is part of how I build, not a final checklist. I treat all input as untrusted, recompute prices and permissions on the server, verify payment webhooks, separate user roles, and prefer read-only access wherever a system only needs to look. Where a protection stands in the way, such as anti-bot checks, I choose a legitimate route over bypassing it.
+            Security is part of how I build, not a final checklist. Input is treated as untrusted, prices and permissions are recomputed on the server, payment webhooks are signature-verified, user roles stay separate, and access is read-only wherever a system only needs to look.
           </p>
         </div>
       </div>
@@ -303,69 +303,53 @@
         </div>
       </div>
 
-      <!-- Skill Bars -->
+      <!-- Core Skills -->
       <div class="skills-section">
         <h3 class="about-subsection-title">Core Skills</h3>
-
-        <div class="skill-bar">
-          <div class="skill-info">
-            <span class="skill-name">JS (Frontend)</span>
-            <span class="skill-percent">90%</span>
+        <dl class="skills-list">
+          <div class="skills-row">
+            <dt>Backend &amp; Automation</dt>
+            <dd>
+              <span class="skills-stack">Python, FastAPI, SQLAlchemy, aiogram, REST APIs</span>
+              <span class="skills-proof">Used in Fashion Cutout Bot, Shop Automation, Maps Hunter</span>
+            </dd>
           </div>
-          <div class="skill-track">
-            <div class="skill-fill" style="width:90%"></div>
+          <div class="skills-row">
+            <dt>Full-stack Web</dt>
+            <dd>
+              <span class="skills-stack">Next.js, React, TypeScript, PostgreSQL, Prisma</span>
+              <span class="skills-proof">Used in Opora Set, Traders Care</span>
+            </dd>
           </div>
-        </div>
-
-        <div class="skill-bar">
-          <div class="skill-info">
-            <span class="skill-name">Python (Backend + Automation)</span>
-            <span class="skill-percent">85%</span>
+          <div class="skills-row">
+            <dt>AI &amp; LLM Integration</dt>
+            <dd>
+              <span class="skills-stack">OpenAI, Gemini and Claude APIs, n8n workflows</span>
+              <span class="skills-proof">Used in Fashion Cutout Bot, Maps Hunter</span>
+            </dd>
           </div>
-          <div class="skill-track">
-            <div class="skill-fill" style="width:85%"></div>
+          <div class="skills-row">
+            <dt>Scraping &amp; Data</dt>
+            <dd>
+              <span class="skills-stack">Playwright, Selenium, httpx / aiohttp, proxies</span>
+              <span class="skills-proof">Used in Maps Hunter, Shop Automation, Opora Set importer</span>
+            </dd>
           </div>
-        </div>
-
-        <div class="skill-bar">
-          <div class="skill-info">
-            <span class="skill-name">AI / ML Integration</span>
-            <span class="skill-percent">80%</span>
+          <div class="skills-row">
+            <dt>Secure Development</dt>
+            <dd>
+              <span class="skills-stack">Auth and roles, server-side validation, signed webhooks, backups</span>
+              <span class="skills-proof">Used in Opora Set, Maps Hunter, GTA RP Server</span>
+            </dd>
           </div>
-          <div class="skill-track">
-            <div class="skill-fill" style="width:80%"></div>
+          <div class="skills-row">
+            <dt>UI/UX &amp; Frontend</dt>
+            <dd>
+              <span class="skills-stack">Design systems, HTML, CSS, JavaScript, responsive layouts</span>
+              <span class="skills-proof">Used in Traders Care, Estate Shine, booking sites</span>
+            </dd>
           </div>
-        </div>
-
-        <div class="skill-bar">
-          <div class="skill-info">
-            <span class="skill-name">PHP / Backend</span>
-            <span class="skill-percent">75%</span>
-          </div>
-          <div class="skill-track">
-            <div class="skill-fill" style="width:75%"></div>
-          </div>
-        </div>
-
-        <div class="skill-bar">
-          <div class="skill-info">
-            <span class="skill-name">Git</span>
-            <span class="skill-percent">73%</span>
-          </div>
-          <div class="skill-track">
-            <div class="skill-fill" style="width:73%"></div>
-          </div>
-        </div>
-
-        <div class="skill-bar">
-          <div class="skill-info">
-            <span class="skill-name">Java</span>
-            <span class="skill-percent">50%</span>
-          </div>
-          <div class="skill-track">
-            <div class="skill-fill" style="width:50%"></div>
-          </div>
-        </div>
+        </dl>
       </div>
     </div>
   </section>
